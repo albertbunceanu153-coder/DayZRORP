@@ -3,22 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ALBERTTZ | Official Gamer Hub & DayZ RP</title>
+    <title>ALBERTTZ | Gamer Hub & DayZ RP</title>
     <style>
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
         body {
             background-color: #0b0c0e;
             color: #e4e6eb;
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
             margin: 0;
             padding: 0;
         }
-        /* Banner mare de sus */
         .hero-banner {
-            background: linear-gradient(to bottom, rgba(11, 12, 14, 0.4), #0b0c0e), 
-                        url('https://steamstatic.com') center/cover no-repeat;
+            background: linear-gradient(to bottom, rgba(11, 12, 14, 0.4), #0b0c0e), url('images (1).jpg') center/cover no-repeat;
             padding: 60px 20px 30px;
             text-align: center;
         }
@@ -64,7 +60,6 @@
             text-align: center;
             font-size: 1.05em;
         }
-        /* Butoane Steam și Discord */
         .social-links {
             display: flex;
             gap: 15px;
@@ -75,7 +70,7 @@
         .btn {
             flex: 1;
             min-width: 260px;
-            max-width: 420px;
+            max-width: 440px;
             background-color: #16181d;
             color: #ffffff;
             text-decoration: none;
@@ -83,27 +78,22 @@
             border-radius: 10px;
             border: 2px solid #f59e0b;
             font-weight: bold;
-            font-size: 1em;
+            font-size: 0.95em;
             transition: all 0.3s ease;
             text-align: center;
             cursor: pointer;
-            word-break: break-all;
         }
         .btn:hover {
             background-color: #f59e0b;
             color: #0b0c0e;
             box-shadow: 0 0 20px rgba(245, 158, 11, 0.6);
-            transform: translateY(-2px);
         }
-        .btn-discord {
-            border-color: #5865F2;
-        }
+        .btn-discord { border-color: #5865F2; }
         .btn-discord:hover {
             background-color: #5865F2;
             color: #ffffff;
             box-shadow: 0 0 20px rgba(88, 101, 242, 0.6);
         }
-        /* Titluri secțiuni */
         .section-title {
             color: #ffffff;
             border-bottom: 2px solid #262932;
@@ -111,11 +101,7 @@
             margin-top: 45px;
             margin-bottom: 25px;
             font-size: 1.5em;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
-        /* Grid Jocuri */
         .games-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -126,66 +112,21 @@
             border-radius: 12px;
             overflow: hidden;
             border: 1px solid #262932;
-            transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+            transition: transform 0.3s, border-color 0.3s;
         }
         .game-card:hover {
             transform: translateY(-6px);
             border-color: #f59e0b;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
         }
         .game-card img {
             width: 100%;
-            height: 145px;
+            height: 155px;
             object-fit: cover;
             display: block;
         }
-        .game-info {
-            padding: 16px;
-        }
-        .game-info h4 {
-            margin: 0 0 6px 0;
-            color: #f59e0b;
-            font-size: 1.2em;
-        }
-        .game-info p {
-            margin: 0;
-            font-size: 0.92em;
-            color: #a0a5b1;
-        }
-        /* Galerie Foto Gameplay (DayZ, CS2, RoadCraft) */
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 15px;
-        }
-        .gallery-item {
-            position: relative;
-            border-radius: 10px;
-            overflow: hidden;
-            border: 1px solid #262932;
-            height: 150px;
-        }
-        .gallery-item img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.4s ease;
-        }
-        .gallery-item:hover img {
-            transform: scale(1.08);
-        }
-        .gallery-caption {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(transparent, rgba(0,0,0,0.9));
-            color: #fff;
-            padding: 8px 12px;
-            font-size: 0.85em;
-            font-weight: bold;
-        }
-        /* Regulament DayZ RP */
+        .game-info { padding: 16px; }
+        .game-info h4 { margin: 0 0 6px 0; color: #f59e0b; font-size: 1.2em; }
+        .game-info p { margin: 0; font-size: 0.92em; color: #a0a5b1; }
         .rules-box {
             background-color: #16181d;
             border-radius: 12px;
@@ -198,15 +139,8 @@
             border-bottom: 1px solid #262932;
             line-height: 1.5;
         }
-        .rule-item:last-of-type {
-            border-bottom: none;
-        }
-        .rule-item strong {
-            color: #f59e0b;
-            font-size: 1.08em;
-            display: block;
-            margin-bottom: 4px;
-        }
+        .rule-item:last-of-type { border-bottom: none; }
+        .rule-item strong { color: #f59e0b; font-size: 1.08em; display: block; margin-bottom: 4px; }
         .warn-box {
             background-color: #261416;
             border: 1px solid #ef4444;
@@ -215,54 +149,37 @@
             border-radius: 8px;
             margin-top: 20px;
         }
-        .warn-box h4 {
-            color: #ef4444;
-            margin: 0 0 10px 0;
-            font-size: 1.15em;
-        }
-        .warn-box ul {
-            margin: 0;
-            padding-left: 20px;
-            line-height: 1.6;
-        }
-        footer {
-            text-align: center;
-            color: #6b7280;
-            font-size: 0.9em;
-            margin-top: 50px;
-        }
+        .warn-box h4 { color: #ef4444; margin: 0 0 10px 0; font-size: 1.15em; }
+        .warn-box ul { margin: 0; padding-left: 20px; line-height: 1.6; }
+        footer { text-align: center; color: #6b7280; font-size: 0.9em; margin-top: 50px; }
     </style>
 </head>
 <body>
 
-    <!-- BANNER SUS -->
     <div class="hero-banner">
-        <img src="https://steamstatic.com" alt="Avatar Alberttz" class="avatar">
+        <img src="images (1).jpg" alt="Avatar Alberttz" class="avatar">
         <h1>ALBERTTZ</h1>
         <div class="tag">🎮 STEAM PLAYER • 🧟 DAYZ RP • 🔫 CS2 • 🚜 SIMULATORS</div>
     </div>
 
     <div class="container">
-        <!-- DESCRIERE -->
         <div class="bio">
-            Salut! Sunt <strong>Alberttz</strong>. Bine ai venit pe hub-ul meu oficial de gaming. Aici găsești profilul meu de Steam, jocurile pe care le joc zilnic, capturi din jocuri și regulamentul oficial pentru DayZ Roleplay.
+            Salut! Sunt <strong>Alberttz</strong>. Bine ai venit pe hub-ul meu oficial de gaming. Aici găsești profilul meu de Steam, jocurile pe care le joc zilnic și regulamentul oficial pentru DayZ Roleplay.
         </div>
 
-        <!-- BUTOANE STEAM & DISCORD -->
         <div class="social-links">
             <a href="https://steamcommunity.com" target="_blank" class="btn">
-                🎮 https://steamcommunity.com
+                🎮 Profil Steam: Alberttz
             </a>
             <button onclick="copiazaDiscord()" class="btn btn-discord" id="discordBtn">
                 💬 Discord: Alberttz (Click să copiezi)
             </button>
         </div>
 
-        <!-- JOCURILE MELE -->
         <h2 class="section-title">🕹️ Jocurile mele de pe Steam</h2>
         <div class="games-grid">
             <div class="game-card">
-                <img src="https://steamstatic.com" alt="DayZ">
+                <img src="images (1).jpg" alt="DayZ">
                 <div class="game-info">
                     <h4>DayZ</h4>
                     <p>Supraviețuire hardcore, loot, baze și Roleplay serios.</p>
@@ -270,7 +187,7 @@
             </div>
 
             <div class="game-card">
-                <img src="https://steamstatic.com" alt="CS2">
+                <img src="images (2).jpg" alt="CS2">
                 <div class="game-info">
                     <h4>Counter-Strike 2</h4>
                     <p>Meciuri competitive, strategie și acțiune tactică.</p>
@@ -278,7 +195,7 @@
             </div>
 
             <div class="game-card">
-                <img src="https://steamstatic.com" alt="RoadCraft">
+                <img src="images (3).jpg" alt="RoadCraft">
                 <div class="game-info">
                     <h4>RoadCraft</h4>
                     <p>Utilaje grele, reconstrucție drumuri și poduri.</p>
@@ -286,17 +203,54 @@
             </div>
 
             <div class="game-card">
-                <img src="https://steamstatic.com" alt="SnowRunner">
-                <div class="game-info">
-                    <h4>SnowRunner</h4>
-                    <p>Off-road extrem prin noroi, apă și zăpadă.</p>
-                </div>
-            </div>
-
-            <div class="game-card">
-                <img src="https://steamstatic.com" alt="Farming Simulator 25">
+                <img src="images.jpg" alt="Farming Simulator 25">
                 <div class="game-info">
                     <h4>Farming Simulator 25</h4>
                     <p>Agricultură modernă, utilaje și ferme.</p>
                 </div>
             </div>
+        </div>
+
+        <h2 class="section-title">📜 Regulament DayZ Roleplay (RP) & Arme</h2>
+        <div class="rules-box">
+            <div class="rule-item">
+                <strong>1. Fără KOS (Kill on Sight)</strong>
+                Este strict interzis să tragi sau să omori un jucător fără o interacțiune Roleplay clară înainte. Trebuie să dai o somație vocală clară (ex: „Stai pe loc, ridică mâinile sau trag!”) și să îi dai timp să reacționeze.
+            </div>
+            <div class="rule-item">
+                <strong>2. Valoarea Vieții (FearRP)</strong>
+                Trebuie să îți prețuiești viața ca în realitate. Dacă ești luat prin surprindere și ai una sau mai multe arme îndreptate spre tine, ești obligat să ridici mâinile și să te conformezi, fără să scoți arma.
+            </div>
+            <div class="rule-item">
+                <strong>3. Reguli Arme & Zone Sigure (SafeZones / Trader)</strong>
+                În zonele de Trader / SafeZone este interzis să ții arma în mână, să tragi, să furi din ghiozdanele/mașinile altora sau să campezi la ieșirea din zona sigură (minim 500m distanță).
+            </div>
+            <div class="rule-item">
+                <strong>4. Fără Metagaming & Combat Log</strong>
+                Nu folosi informații de pe Discord, hartă externă sau stream-uri pentru a obține avantaje în joc. Deconectarea (Alt+F4) în timpul unui conflict sau timp de 15 minute după un schimb de focuri este sancționată grav.
+            </div>
+            <div class="rule-item">
+                <strong>5. Raid la Baze & Mașini</strong>
+                Furtul sau distrugerea bazelor se face doar conform programului de Raid (sau prin metodele permise de server, fără glitch-uri / sărit peste pereți cu obiecte).
+            </div>
+
+            <div class="warn-box">
+                <h4>⚠️ Sistem de Sancțiuni (Warn & Ban)</h4>
+                <ul>
+                    <li><strong>1/3 Warn:</strong> Avertisment oficial pe Discord + explicație din partea staff-ului (pentru greșeli minore de RP).</li>
+                    <li><strong>2/3 Warn:</strong> Ban temporar 24 - 72 de ore + ștergerea armelor/echipamentului obținut prin încălcarea regulilor.</li>
+                    <li><strong>3/3 Warn:</strong> Ban 7 zile sau Ban Permanent pe server.</li>
+                    <li><strong>Ban Permanent Direct:</strong> Coduri (Cheats/Aimbot/Wallhack), duplicare de iteme (Duping), bug abuse sau reclamă.</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 Alberttz • Creat pentru comunitatea de Steam & DayZ RP
+        </footer>
+    </div>
+
+    <script>
+        function copiazaDiscord() {
+            navigator.clipboard.writeText("Alberttz");
+            
